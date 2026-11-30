@@ -1,1 +1,0 @@
-# Sistema-de-gesti-n-de-clases-y-eventos-LA-NAVE
