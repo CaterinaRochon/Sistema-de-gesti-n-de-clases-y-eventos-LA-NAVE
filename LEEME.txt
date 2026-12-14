@@ -1,0 +1,13 @@
+CREDENCIALES DE ACCESO AL SISTEMA (login.php):
+   - Rol Administrador (Panel completo, ABMs, Cuotas y Reportes):
+     Email: admin@lanave.com
+     Contraseña: 1234
+
+   - Rol Profesor (Lista de alumnos de sus talleres, datos médicos/emergencia y asistencia):
+     Email 1: laura.profe@lanave.com
+     Email 2: martin.profe@lanave.com
+     Contraseña: 1234
+
+   - Rol Boletero (Validación de entradas en puerta por fecha):
+     Email: boleteria@lanave.com
+     Contraseña: 1234
