@@ -20,6 +20,8 @@ SET time_zone = "+00:00";
 --
 -- Base de datos: `la_nave_circo`
 --
+create database if not exists `la_nave_circo`;
+use `la_nave_circo`;
 
 -- --------------------------------------------------------
 
